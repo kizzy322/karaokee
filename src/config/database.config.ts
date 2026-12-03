@@ -1,5 +1,5 @@
 import { DataSourceOptions } from 'typeorm';
-import { Genre, QueueEntry, Song, SongRequest, User } from './entities';
+import { Genre, QueueEntry, Song, SongRequest, User } from '../entities';
 
 export const databaseOptions: DataSourceOptions = {
   type: 'mysql',
@@ -13,4 +13,3 @@ export const databaseOptions: DataSourceOptions = {
   entities: [User, Genre, Song, SongRequest, QueueEntry],
   synchronize: false,
 };
-

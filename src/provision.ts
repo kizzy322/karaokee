@@ -1,6 +1,6 @@
 import 'reflect-metadata';
 import { DataSource } from 'typeorm';
-import { databaseOptions } from './database';
+import { databaseOptions } from './config/database.config';
 import { Role, User } from './entities';
 
 async function provision() {

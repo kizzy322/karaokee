@@ -3,7 +3,7 @@ import { Logger, ValidationPipe } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import { readFileSync } from 'node:fs';
 import { AppModule } from './app.module';
-import { ApiErrorFilter } from './errors';
+import { ApiErrorFilter } from './common/filters/api-error.filter';
 
 async function bootstrap() {
   const keyPath = process.env.TLS_KEY_PATH;
